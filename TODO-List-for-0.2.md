@@ -1,3 +1,0 @@
-- Use the DocumentView Framework;
-- Include Save/Save As facility;
-- Include undo/redo;
